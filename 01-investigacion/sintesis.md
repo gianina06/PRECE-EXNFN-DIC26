@@ -6,3 +6,6 @@
 1. Pedile a NotebookLM que arme una **síntesis** orientada a esa pregunta, a partir de las fuentes de tu cuaderno.
 2. Pedile que te entregue la síntesis como archivo **.docx**.
 3. Subí el archivo a la carpeta `01-investigacion` **únicamente** (a esta misma carpeta).
+
+4. **Enlace NotebookLM** SINTESIS 
+https://notebook.google.com/notebook/a0de1e46-081c-4245-9485-d04929c7584e
